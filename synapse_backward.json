@@ -1,12 +1,18 @@
 {
     "contract": "bodhi.seed.v1",
     "source_node": "100048777766367/seed",
-    "timestamp": 1798432838,
+    "timestamp": 1798482635,
     "gradients_for_eye": [
-        -0.0004,
+        -0.0005,
         -0.0001
     ],
     "super_xor_masks": {
+        "100048777766367/retina": [
+            3118.639,
+            58256.7183,
+            1761.021,
+            48880.0492
+        ],
         "100048777766367/cochlea": [
             58117.1122,
             8628.5447,
@@ -32,5 +38,5 @@
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "9481a86fde87380239622c2751f1fe2ad5c7854d5db4737ed01398903627e5173f81dcb0176a85a24decc4613af4115f1cc82607e78be3b9081facb6bf57faca"
+    "quantum_cid": "cd54ac6dbba31e9809610b31dc17eeb513c73de6604fb7ecf513aadaaf82e7a821cf7f7c434a960b71c7735b62f1bde6124804d7a6541daf15c82ce41c72056b"
 }
